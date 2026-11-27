@@ -102,5 +102,5 @@ Visualize the results using matplotlib and seaborn
 
 The default hyperparameters in src/train.py, src/models.py, and src/datasets.py correspond to the settings used to produce the main results in the manuscript (e.g., hidden size, number of layers, dropout rate, sequence length, batch size).
 
-If you change these settings, please document them for reproducibility.
+If you change these settings, please document them for reproducibility..
 
